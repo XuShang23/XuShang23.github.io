@@ -3,7 +3,7 @@
 
 ~~~
 {}{img_left}{img/me2.png}{alt text}{200}{200}{}
-I am currently a second year Ph.D. student in Electrical and Computer Engineering at the University of California San Diego, 
+I am currently a third year Ph.D. student in Electrical and Computer Engineering at the University of California San Diego, 
 working with Professor [https://zhengy09.github.io/index.html Yang Zheng]. \n
 
 Previously, I was a master student at University of Michigan, Ann Arbor, majoring in Mechanical Engineering. 
@@ -14,6 +14,9 @@ nonlinear systems with high-dimensional measured data and develop efficient opti
 ~~~
 
 === Updates
+- \[9\/2025\] Check our new preprint [https://arxiv.org/abs/2509.09027 Regularization in Data-driven Predictive Control: A Convex Relaxation Perspective]. 
+- \[8\/2025\] Presented a talk [files/2025_CCTA.pdf Dictionary-free Koopman Predictive Control for Autonomous Vehicles in Mixed Traffic] in 2025 CCTA.
+- \[7\/2025\] Presented a talk [files/2025_ACC.pdf Willems’ fundamental lemma for nonlinear systems with Koopman linear embedding] in 2025 ACC.
 - \[5\/2025\] Our paper [https://arxiv.org/abs/2504.06240 Dictionary-free Koopman Predictive Control for Autonomous Vehicles in Mixed Traffic] was accepted for publication 
 in CCTA 2025. Thanks to Prof. [https://www.egr.msu.edu/rival/ Zhaojian Li] and my advisor Prof. [https://zhengy09.github.io/ Yang Zheng].
 - \[11\/2024\] Our paper [https://arxiv.org/abs/2409.16389 Willems’ Fundamental Lemma for Nonlinear Systems with Koopman Linear Embedding] was accepted for publication 
@@ -28,5 +31,4 @@ in the L4DC and here is the [files/L4DC_poster.pdf poster]. Thanks to my advisor
 - \[01\/2024\] Presented a talk [https://drive.google.com/file/d/1rLv_lBOBuC0Sf4_fW_Ld_oZGTm-xJNSR/view Convex approximations of Data-enabled Predictive Control with Applications to Mixed Traffic] in the
 [https://sites.google.com/ucsd.edu/soc-lab/home?authuser=0 CO-PI seminar].
 - \[01\/2024\] Our paper [https://ieeexplore.ieee.org/abstract/document/10645044 Smoothing Mixed Traffic with Robust Data-driven Predictive Control for Connected and Autonomous Vehicles] was 
-accepted for publication in ACC 2024. Thanks to my great collaborator Dr. [https://wjiawei.com/ Jiawei Wang] and 
-my advisor Prof. [https://zhengy09.github.io/ Yang Zheng].
+accepted for publication in ACC 2024. Thanks to my great collaborator Dr. [https://wjiawei.com/ Jiawei Wang] and my advisor Prof. [https://zhengy09.github.io/ Yang Zheng].
