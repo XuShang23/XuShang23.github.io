@@ -5,9 +5,13 @@
 For the updated list of publications, please see [https://scholar.google.com/citations?user=PVBx6FsAAAAJ&hl=en my google scholar page].
 
 === Preprint
+. [https://arxiv.org/abs/2602.14537 On the existence of Koopman linear embeddings for controlled nonlinear systems] \n
+/Submitted/ \n
+*Xu Shang*, Jorge Cortes, Yang Zheng
 . [https://arxiv.org/abs/2509.09027 Regularization in Data-driven Predictive Control: A Convex Relaxation Perspective] \n
 /Submitted/ \n
 *Xu Shang*, Yang Zheng
+
 
 === Journal 
 . [https://arxiv.org/abs/2401.15826 Decentralized Robust Data-driven Predictive Control for Smoothing Mixed Traffic Flow] \n
@@ -21,6 +25,12 @@ For the updated list of publications, please see [https://scholar.google.com/cit
 *Xu Shang*, Azim Eskandarian
 
 === Conference
+. [https://arxiv.org/abs/2511.02008 On the Exponential Stability of Koopman Model Predictive Control] \n
+/Learning for Dynamics and Control 2026/ \n
+*Xu Shang*, Jorge Cortes, Yang Zheng
+. [https://arxiv.org/abs/2603.07395 Online Tracking with Predictions for Nonlinear Systems with Koopman Linear Embedding] \n
+/Learning for Dynamics and Control 2026/ \n
+Chih-Fan Pai, *Xu Shang*, Jiachen Qian, Yang Zheng
 . [https://arxiv.org/abs/2504.06240 Dictionary-free Koopman Predictive Control for Autonomous Vehicles in Mixed Traffic] \n
 /IEEE Conference on Control Technology and Applications 2025/ \n
 *Xu Shang*, Zhaojian Li, Yang Zheng
